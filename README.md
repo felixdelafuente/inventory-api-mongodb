@@ -18,12 +18,13 @@ SETUP INSTRUCTIONS:
    npm start
 
 API ENDPOINTS:
-- GET    /api/inventory          - Get all items
-- GET    /api/inventory/:id      - Get item by ID
-- POST   /api/inventory          - Create new item
-- PUT    /api/inventory/:id      - Update item
-- DELETE /api/inventory/:id      - Delete item
-- GET    /api/health             - Health check
+
+- GET /api/inventory - Get all items
+- GET /api/inventory/:id - Get item by ID
+- POST /api/inventory - Create new item
+- PUT /api/inventory/:id - Update item
+- DELETE /api/inventory/:id - Delete item
+- GET /api/health - Health check
 
 BENEFITS OF TYPESCRIPT:
 ✅ Type safety prevents runtime errors
@@ -34,28 +35,28 @@ BENEFITS OF TYPESCRIPT:
 
 PROJECT STRUCTURE:
 src/
-├── server.ts                 # Entry point
+├── server.ts # Entry point
 ├── types/
-│   └── inventory.types.ts    # Type definitions
+│ └── inventory.types.ts # Type definitions
 ├── models/
-│   └── inventory.model.ts    # Mongoose model
+│ └── inventory.model.ts # Mongoose model
 ├── controllers/
-│   └── inventory.controller.ts
+│ └── inventory.controller.ts
 ├── routes/
-│   └── inventory.routes.ts
+│ └── inventory.routes.ts
 ├── middleware/
-│   ├── validation.ts
-│   └── errorHandler.ts
+│ ├── validation.ts
+│ └── errorHandler.ts
 └── utils/
-    └── AppError.ts           # Custom error class
+└── AppError.ts # Custom error class
 
 SAMPLE REQUEST:
 {
-  "name": "Laptop Dell XPS 15",
-  "sku": "DELL-XPS-001",
-  "description": "High-performance laptop",
-  "quantity": 50,
-  "price": 1299.99,
-  "category": "Electronics",
-  "isActive": true
+"name": "Laptop Dell XPS 15",
+"sku": "DELL-XPS-001",
+"description": "High-performance laptop",
+"quantity": 50,
+"price": 1299.99,
+"category": "Electronics",
+"isActive": true
 }
